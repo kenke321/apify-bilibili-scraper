@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Bilibili Scraper Output",
+  "properties": {
+    "videos": {
+      "type": "string",
+      "title": "Scraped Bilibili Videos",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

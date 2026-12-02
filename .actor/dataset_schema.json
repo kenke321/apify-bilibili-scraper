@@ -1,0 +1,36 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Bilibili Videos Overview",
+      "transformation": {
+        "fields": [
+          "bvid",
+          "title",
+          "authorName",
+          "views",
+          "likes",
+          "favorites",
+          "replies",
+          "pubDateIso",
+          "url"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "bvid": { "label": "BV ID", "format": "text" },
+          "title": { "label": "Title", "format": "text" },
+          "authorName": { "label": "Creator", "format": "text" },
+          "views": { "label": "Views", "format": "number" },
+          "likes": { "label": "Likes", "format": "number" },
+          "favorites": { "label": "Favorites", "format": "number" },
+          "replies": { "label": "Comments", "format": "number" },
+          "pubDateIso": { "label": "Published", "format": "date" },
+          "url": { "label": "URL", "format": "link" }
+        }
+      }
+    }
+  }
+}

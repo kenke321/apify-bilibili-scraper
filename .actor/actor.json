@@ -1,0 +1,17 @@
+{
+  "actorSpecification": 1,
+  "name": "bilibili-video-transcript-scraper",
+  "title": "Bilibili Video, Comments & Danmaku Scraper",
+  "description": "Fast, lightweight Bilibili Scraper & API. Search Bilibili videos by keyword, URL/BV ID, or trending feed. Extract video metadata, view/like/coin stats, top comments, danmaku (bullet comments), and clean AI/RAG-ready JSON & Markdown.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "python-empty"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile",
+  "readme": "../README.md"
+}

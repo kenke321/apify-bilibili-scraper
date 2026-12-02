@@ -1,0 +1,73 @@
+{
+  "title": "Bilibili Video, Comments & Danmaku Scraper Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "searchKeywords": {
+      "title": "Search Keywords",
+      "type": "array",
+      "description": "Keywords to search on Bilibili (supports Chinese & English, e.g., 'AI Agent', '大模型').",
+      "editor": "stringList",
+      "default": ["AI Agent"],
+      "prefill": ["AI Agent"]
+    },
+    "videoUrlsOrBvids": {
+      "title": "Video URLs or BV IDs (Optional)",
+      "type": "array",
+      "description": "Direct Bilibili video URLs (e.g., https://www.bilibili.com/video/BV1xx411c7mD) or BV IDs (e.g., BV1xx411c7mD).",
+      "editor": "stringList",
+      "default": []
+    },
+    "sortOrder": {
+      "title": "Search Sort Order",
+      "type": "string",
+      "description": "Sort order when searching by keyword.",
+      "editor": "select",
+      "enum": ["totalrank", "click", "pubdate", "dm", "stow"],
+      "enumTitles": ["Comprehensive (Default)", "Most Viewed", "Newest Published", "Most Danmaku", "Most Favorited"],
+      "default": "totalrank"
+    },
+    "maxItems": {
+      "title": "Max Videos to Extract",
+      "type": "integer",
+      "description": "Maximum number of unique Bilibili videos to return.",
+      "default": 20,
+      "minimum": 1,
+      "maximum": 2000
+    },
+    "includeComments": {
+      "title": "Include Top Comments",
+      "type": "boolean",
+      "description": "Extract top user comments for each video.",
+      "default": true
+    },
+    "maxCommentsPerVideo": {
+      "title": "Max Comments per Video",
+      "type": "integer",
+      "description": "Maximum number of top comments to extract per video.",
+      "default": 10,
+      "minimum": 1,
+      "maximum": 100
+    },
+    "includeDanmaku": {
+      "title": "Include Danmaku (Bullet Comments)",
+      "type": "boolean",
+      "description": "Extract timestamped danmaku (on-screen bullet comments) for each video.",
+      "default": false
+    },
+    "maxDanmakuPerVideo": {
+      "title": "Max Danmaku per Video",
+      "type": "integer",
+      "description": "Maximum number of danmaku lines to attach per video.",
+      "default": 30,
+      "minimum": 1,
+      "maximum": 500
+    },
+    "fetchTrendingIfEmpty": {
+      "title": "Fetch Trending Feed if No Input",
+      "type": "boolean",
+      "description": "If both searchKeywords and videoUrlsOrBvids are empty, scrape Bilibili Popular/Trending videos.",
+      "default": true
+    }
+  }
+}
